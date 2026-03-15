@@ -1,4 +1,5 @@
 #!/usr/bin/env npx tsx
+import "dotenv/config";
 import { GoogleGenAI } from "@google/genai";
 import * as fs from "node:fs";
 import * as path from "node:path";
@@ -134,7 +135,7 @@ async function main(): Promise<void> {
     process.exit(1);
   }
 
-  const apiKey = process.env.GEMINI_API_KEY;
+  const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
   if (!apiKey) {
     console.error(
       "Missing API key. Set GEMINI_API_KEY or GOOGLE_API_KEY in your environment."

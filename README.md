@@ -29,7 +29,7 @@ Scripts for generating images with the Google Gemini API and optimizing them for
    GEMINI_API_KEY=your_key_here
    ```
 
-   The generate script reads `GEMINI_API_KEY` (or `GOOGLE_API_KEY`) from the environment.
+   The generate script auto-loads `.env` and reads `GEMINI_API_KEY` (or `GOOGLE_API_KEY`).
 
 ## Usage
 
